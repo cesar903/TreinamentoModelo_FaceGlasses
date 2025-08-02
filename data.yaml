@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['glasses']
+
+roboflow:
+  workspace: cesar-7bfus
+  project: glasses-detection-on-face-jvi1l
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/cesar-7bfus/glasses-detection-on-face-jvi1l/dataset/1
